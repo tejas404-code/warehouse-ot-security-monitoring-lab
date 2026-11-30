@@ -1,0 +1,6 @@
+{
+  "approved_modbus_writers": [
+    "10.20.20.10"
+  ],
+  "allowed_it_to_ot_flows": []
+}

@@ -1,0 +1,7 @@
+ip,hostname,asset_type,zone,criticality,owner
+10.20.10.10,plc-conveyor-01,Simulated PLC,OT,High,Warehouse Controls
+10.20.10.11,plc-sorter-01,Simulated PLC,OT,High,Warehouse Controls
+10.20.20.10,eng-ws-01,Engineering Workstation,OT,High,Controls Engineering
+10.20.30.10,hmi-palletizer-01,Simulated HMI,OT,High,Warehouse Operations
+10.20.30.20,historian-01,Historian,OT,Medium,Warehouse Operations
+10.10.10.25,analyst-ws-01,Analyst Workstation,IT,Low,Security Operations
